@@ -115,6 +115,23 @@
 
 </details>
 
+<!-- GP09.5 R01 — Portfolio in Numbers -->
+
+<h4 align="center">Portfolio in Numbers</h4>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-profile/portfolio/language-proficiency-en-dark-r01.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/github-profile/portfolio/language-proficiency-en-light-r01.svg">
+    <img src="./assets/github-profile/portfolio/language-proficiency-en-light-r01.svg" width="340" alt="Language proficiency — assessment pending">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-profile/portfolio/projects-by-domain-en-dark-r01.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/github-profile/portfolio/projects-by-domain-en-light-r01.svg">
+    <img src="./assets/github-profile/portfolio/projects-by-domain-en-light-r01.svg" width="378" alt="Projects by domain — distribution pending">
+  </picture>
+</p>
+
 <!-- GP09.4 R03 — Mindset & Method -->
 
 <p align="center">
@@ -144,8 +161,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-profile/mindset/signature-en-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/github-profile/mindset/signature-en-light.svg">
-    <img src="./assets/github-profile/mindset/signature-en-light.svg" width="260" alt="From Insight to Impact.">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-profile/mindset/signature-en-dark-r02.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/github-profile/mindset/signature-en-light-r02.svg">
+    <img src="./assets/github-profile/mindset/signature-en-light-r02.svg" width="260" alt="From Insight to Impact.">
   </picture>
 </p>
