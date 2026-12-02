@@ -23,7 +23,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/github-profile/education/academic-r05.svg" width="100%" alt="Economics, Federal University of Viçosa, 2014. Data Science, PUC Minas, 2022.">
+  <img src="./assets/github-profile/education/academic-r06.svg" width="100%" alt="Economics, Federal University of Viçosa, 2014. Data Science, PUC Minas, 2022.">
 </p>
 
 
@@ -47,33 +47,21 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/eduardojr-pereira/data-science-knowledge-base">
-    <img src="./assets/github-profile/knowledge-base/overview-kpis.svg"
+  <img src="./assets/github-profile/knowledge-base/overview-kpis.svg"
      width="100%"
      alt="11 Study Areas · 139 Notebooks · 140 Technical Guides">
-  </a>
 </p>
 
-<details>
-<summary><strong>Explore Study Areas</strong></summary>
+<!-- GP09.5 R03 — Study Areas -->
 
-<ul>
-<li><a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/00_supplementary_resources">00 — Supplementary Resources</a></li>
-<li><a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/01_python_programming">01 — Python Programming</a></li>
-<li><a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/02_data_analysis_visualization">02 — Data Analysis &amp; Visualization</a></li>
-<li><a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/03_statistics">03 — Statistics</a></li>
-<li><a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/04_relational_nosql_databases">04 — Relational &amp; NoSQL Databases</a></li>
-<li><a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/05_machine_learning">05 — Machine Learning</a></li>
-<li><a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/06_natural_language_processing">06 — Natural Language Processing</a></li>
-<li><a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/07_deep_learning">07 — Deep Learning</a></li>
-<li><a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/08_image_analysis_classification">08 — Image Analysis &amp; Classification</a></li>
-<li><a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/09_recommender_systems">09 — Recommender Systems</a></li>
-<li><a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/10_big_data_distributed_processing">10 — Big Data &amp; Distributed Processing</a></li>
-</ul>
-
-<p><a href="https://github.com/eduardojr-pereira/data-science-knowledge-base">View repository ↗</a></p>
-
-</details>
+<p align="left">
+<a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/00_supplementary_resources"><img src="./assets/github-profile/navigation/study-area-00-en.svg" width="410" alt="00 — Supplementary Resources"></a> <a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/06_natural_language_processing"><img src="./assets/github-profile/navigation/study-area-06-en.svg" width="410" alt="06 — Natural Language Processing"></a><br>
+<a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/01_python_programming"><img src="./assets/github-profile/navigation/study-area-01-en.svg" width="410" alt="01 — Python Programming"></a> <a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/07_deep_learning"><img src="./assets/github-profile/navigation/study-area-07-en.svg" width="410" alt="07 — Deep Learning"></a><br>
+<a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/02_data_analysis_visualization"><img src="./assets/github-profile/navigation/study-area-02-en.svg" width="410" alt="02 — Data Analysis &amp; Visualization"></a> <a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/08_image_analysis_classification"><img src="./assets/github-profile/navigation/study-area-08-en.svg" width="410" alt="08 — Image Analysis &amp; Classification"></a><br>
+<a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/03_statistics"><img src="./assets/github-profile/navigation/study-area-03-en.svg" width="410" alt="03 — Statistics"></a> <a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/09_recommender_systems"><img src="./assets/github-profile/navigation/study-area-09-en.svg" width="410" alt="09 — Recommender Systems"></a><br>
+<a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/04_relational_nosql_databases"><img src="./assets/github-profile/navigation/study-area-04-en.svg" width="410" alt="04 — Relational &amp; NoSQL Databases"></a> <a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/10_big_data_distributed_processing"><img src="./assets/github-profile/navigation/study-area-10-en.svg" width="410" alt="10 — Big Data &amp; Distributed Processing"></a><br>
+<a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/05_machine_learning"><img src="./assets/github-profile/navigation/study-area-05-en.svg" width="410" alt="05 — Machine Learning"></a>
+</p>
 
 <p align="center">
   <picture>
@@ -90,7 +78,7 @@
 
 <p align="left">
   <a href="https://eduardojr-pereira.github.io/data-science-portfolio/selected_projects/bike_sharing/reports/index.html"><img
-    src="./assets/github-profile/selected-projects/bike-sharing-profile-r02.svg"
+    src="./assets/github-profile/selected-projects/bike-sharing-profile-r03.svg"
     width="390"
     alt="Bike Sharing — Demand and Operational Insights. Data Analytics, Machine Learning, Python, pandas, scikit-learn and Plotly."></a>
 </p>
@@ -100,18 +88,20 @@
 <details>
 <summary><strong>Explore Learning Labs</strong></summary>
 
-<p>No public projects listed yet.</p>
-
-<p><a href="https://github.com/eduardojr-pereira/data-science-portfolio/tree/main/learning_labs">Browse Learning Labs ↗</a></p>
+<p align="left">
+<img src="./assets/github-profile/navigation/projects-empty-status-en.svg" width="410" alt="No public projects listed yet."><br>
+<a href="https://github.com/eduardojr-pereira/data-science-portfolio/tree/main/learning_labs"><img src="./assets/github-profile/navigation/browse-learning-labs-en.svg" width="410" alt="Browse Learning Labs"></a>
+</p>
 
 </details>
 
 <details>
 <summary><strong>Explore Independent Experiments</strong></summary>
 
-<p>No public projects listed yet.</p>
-
-<p><a href="https://github.com/eduardojr-pereira/data-science-portfolio/tree/main/independent_experiments">Browse Independent Experiments ↗</a></p>
+<p align="left">
+<img src="./assets/github-profile/navigation/projects-empty-status-en.svg" width="410" alt="No public projects listed yet."><br>
+<a href="https://github.com/eduardojr-pereira/data-science-portfolio/tree/main/independent_experiments"><img src="./assets/github-profile/navigation/browse-independent-experiments-en.svg" width="410" alt="Browse Independent Experiments"></a>
+</p>
 
 </details>
 
