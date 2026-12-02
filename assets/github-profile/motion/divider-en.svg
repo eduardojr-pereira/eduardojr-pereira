@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+ width="1280" height="24" viewBox="0 0 640 12" role="img">
+<style>
+.line { stroke: #9D603B; }
+.dot  { fill: #9D603B; }
+@media (prefers-color-scheme: dark) {
+  .line { stroke: #C98D62; }
+  .dot  { fill: #C98D62; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .travel { animation: travel 6s linear infinite; }
+  @keyframes travel {
+    from { transform: translateX(0px); }
+    to   { transform: translateX(712px); }
+  }
+}
+</style>
+<defs>
+  <clipPath id="clip">
+    <rect width="640" height="12"/>
+  </clipPath>
+  <linearGradient id="trail">
+    <stop class="dot" offset="0" stop-opacity="0"/>
+    <stop class="dot" offset="1"/>
+  </linearGradient>
+</defs>
+<path d="M0 6H640" class="line" stroke-opacity=".35" stroke-width="1"/>
+<g clip-path="url(#clip)">
+  <g class="travel">
+    <path d="M-72 6H0" stroke="url(#trail)" stroke-width="1.5"/>
+    <circle cy="6" r="2" class="dot"/>
+  </g>
+</g>
+</svg>
