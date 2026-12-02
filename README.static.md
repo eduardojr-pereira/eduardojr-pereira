@@ -1,52 +1,31 @@
-<!-- GP08 R02 — preview release; SVG assets temporarily local to this profile repository. -->
+<!-- EP GitHub Profile — GP09 Hero -->
 
-<div align="center">
-
-[English](./README.static.md) · [Português](./README.pt-BR.static.md) · [Animated version](./README.md)
-
-# Eduardo Pereira
-
-**Economics × Data Science**
-
-</div>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-profile/motion/orbital-en-dark-static.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/github-profile/motion/orbital-en-light-static.svg">
-    <img src="./assets/github-profile/motion/orbital-en-light-static.svg" alt="Economics and Statistics — intersecting circles with the EP monogram." width="640">
-  </picture>
+<p align="right">
+  <a href="./README.static.md">English</a> ·
+  <a href="./README.pt-BR.static.md">Português</a> ·
+  <a href="./README.md">Animated version</a>
 </p>
 
-<div align="center">
-
-### Making sense of complexity.
-
-**Finding meaning in data.**
-
-Data Analytics · Econometrics · Market Intelligence · Predictive Modeling
-
-[Website](https://eduardojr-pereira.github.io/data-science-portfolio/) · [Portfolio](https://github.com/eduardojr-pereira/data-science-portfolio) · [Knowledge Base](https://github.com/eduardojr-pereira/data-science-knowledge-base) · [LinkedIn](https://www.linkedin.com/in/eduardo-jr-pereira/)
-
-</div>
-
-### About me
+<table width="100%">
+<tr>
+<td width="54%" valign="middle" align="left">
+  <h1>Eduardo Pereira</h1>
+  <h3>Making sense of complexity.</h3>
+  <p><strong>Finding meaning in data.</strong></p>
+  <p>My background in Economics and Data Science connects economic reasoning, statistical methods and computational tools to the investigation of real-world problems.</p>
+  <p><a href="https://eduardojr-pereira.github.io/data-science-portfolio/"><img src="./assets/github-profile/hero/website.svg" width="24" alt="Website"></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/eduardo-jr-pereira/"><img src="./assets/github-profile/hero/linkedin.svg" width="24" alt="LinkedIn"></a>&nbsp;&nbsp;<a href="mailto:eduardojr.pereira@gmail.com"><img src="./assets/github-profile/hero/email.svg" width="24" alt="Email"></a></p>
+</td>
+<td width="46%" valign="middle" align="center">
+  <img src="./assets/github-profile/hero/orbital-en-static.svg"
+   width="100%" alt="Economics × Data Science — EP">
+</td>
+</tr>
+</table>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-profile/motion/divider-en-dark-static.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/github-profile/motion/divider-en-light-static.svg">
-    <img src="./assets/github-profile/motion/divider-en-light-static.svg" alt="" width="100%">
-  </picture>
+  <img src="./assets/github-profile/hero/specialties-en.svg"
+   width="100%" alt="Data Analytics · Econometrics · Market Intelligence · Predictive Modeling">
 </p>
-
-**Where curiosity meets method.**
-
-My background in Economics and Data Science connects economic reasoning, statistical methods and computational tools to the investigation of real-world problems.
-
-Drawing on experience across different industries, I approach data with curiosity, analytical rigor and attention to context, seeking evidence that supports better-informed decisions.
-
-*Less assumption. More understanding.*
 
 ### Selected Projects
 

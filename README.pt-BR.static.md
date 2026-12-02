@@ -1,52 +1,31 @@
-<!-- GP08 R02 — preview release; SVG assets temporarily local to this profile repository. -->
+<!-- EP GitHub Profile — GP09 Hero -->
 
-<div align="center">
-
-[English](./README.static.md) · [Português](./README.pt-BR.static.md) · [Versão animada](./README.pt-BR.md)
-
-# Eduardo Pereira
-
-**Economia × Ciência de Dados**
-
-</div>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-profile/motion/orbital-pt-BR-dark-static.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/github-profile/motion/orbital-pt-BR-light-static.svg">
-    <img src="./assets/github-profile/motion/orbital-pt-BR-light-static.svg" alt="Economia e Estatística — círculos em interseção com o monograma EP." width="640">
-  </picture>
+<p align="right">
+  <a href="./README.static.md">English</a> ·
+  <a href="./README.pt-BR.static.md">Português</a> ·
+  <a href="./README.pt-BR.md">Versão animada</a>
 </p>
 
-<div align="center">
-
-### Compreender a complexidade.
-
-**Encontrar significado nos dados.**
-
-Análise de dados · Econometria · Inteligência de mercado · Modelagem preditiva
-
-[Site](https://eduardojr-pereira.github.io/data-science-portfolio/) · [Portfolio](https://github.com/eduardojr-pereira/data-science-portfolio) · [Knowledge Base](https://github.com/eduardojr-pereira/data-science-knowledge-base) · [LinkedIn](https://www.linkedin.com/in/eduardo-jr-pereira/)
-
-</div>
-
-### Sobre mim
+<table width="100%">
+<tr>
+<td width="54%" valign="middle" align="left">
+  <h1>Eduardo Pereira</h1>
+  <h3>Compreender a complexidade.</h3>
+  <p><strong>Encontrar significado nos dados.</strong></p>
+  <p>Minha formação em Economia e Ciência de Dados conecta o raciocínio econômico, os métodos estatísticos e as ferramentas computacionais à investigação de problemas reais.</p>
+  <p><a href="https://eduardojr-pereira.github.io/data-science-portfolio/"><img src="./assets/github-profile/hero/website.svg" width="24" alt="Site"></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/eduardo-jr-pereira/"><img src="./assets/github-profile/hero/linkedin.svg" width="24" alt="LinkedIn"></a>&nbsp;&nbsp;<a href="mailto:eduardojr.pereira@gmail.com"><img src="./assets/github-profile/hero/email.svg" width="24" alt="E-mail"></a></p>
+</td>
+<td width="46%" valign="middle" align="center">
+  <img src="./assets/github-profile/hero/orbital-pt-BR-static.svg"
+   width="100%" alt="Economia × Ciência de Dados — EP">
+</td>
+</tr>
+</table>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-profile/motion/divider-pt-BR-dark-static.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/github-profile/motion/divider-pt-BR-light-static.svg">
-    <img src="./assets/github-profile/motion/divider-pt-BR-light-static.svg" alt="" width="100%">
-  </picture>
+  <img src="./assets/github-profile/hero/specialties-pt-BR.svg"
+   width="100%" alt="Análise de Dados · Econometria · Inteligência de Mercado · Modelagem Preditiva">
 </p>
-
-**Onde a curiosidade encontra o método.**
-
-Minha formação em Economia e Ciência de Dados conecta o raciocínio econômico, os métodos estatísticos e as ferramentas computacionais à investigação de problemas reais.
-
-Com experiências em diferentes setores, abordo os dados com curiosidade, rigor analítico e atenção ao contexto, buscando evidências que contribuam para decisões mais bem fundamentadas.
-
-*Menos suposições. Mais compreensão.*
 
 ### Projetos selecionados
 
