@@ -1,11 +1,11 @@
 <!-- EP GitHub Profile — GP09 Hero -->
 
 <p align="left">
-  <img align="right"
+  <picture><img align="right"
    src="./assets/github-profile/hero/orbital-en-r02.svg"
-   width="50%" alt="Context &amp; Evidence — EP">
-  <img src="./assets/github-profile/hero/intro-r04.svg"
-   width="45%" alt="Making sense of complexity. Finding meaning in data. Data Analytics · Econometrics · Market Intelligence · Predictive Modeling">
+   width="50%" alt="Context &amp; Evidence — EP"></picture>
+  <picture><img src="./assets/github-profile/hero/intro-r04.svg"
+   width="45%" alt="Making sense of complexity. Finding meaning in data. Data Analytics · Econometrics · Market Intelligence · Predictive Modeling"></picture>
 </p>
 
 <p align="left">
@@ -23,7 +23,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/github-profile/education/academic-r06.svg" width="100%" alt="Economics, Federal University of Viçosa, 2014. Data Science, PUC Minas, 2022.">
+  <picture><img src="./assets/github-profile/education/academic-r06.svg" width="100%" alt="Economics, Federal University of Viçosa, 2014. Data Science, PUC Minas, 2022."></picture>
 </p>
 
 
@@ -38,18 +38,18 @@
 <h3 align="center">Data Science Knowledge Base</h3>
 
 <p align="center">
-  <a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/01_python_programming"><img src="./assets/github-profile/knowledge-base/badge-python.svg" height="24" alt="Python"></a>
-  <a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/04_relational_nosql_databases"><img src="./assets/github-profile/knowledge-base/badge-sql.svg" height="24" alt="SQL"></a>
-  <a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/05_machine_learning"><img src="./assets/github-profile/knowledge-base/badge-scikit-learn-r02.svg" height="24" alt="scikit-learn"></a>
-  <a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/07_deep_learning"><img src="./assets/github-profile/knowledge-base/badge-tensorflow.svg" height="24" alt="TensorFlow"></a>
-  <a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/10_big_data_distributed_processing"><img src="./assets/github-profile/knowledge-base/badge-apache-spark.svg" height="24" alt="Apache Spark"></a>
-  <a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/commits/main/"><img src="./assets/github-profile/knowledge-base/badge-git.svg" height="24" alt="Git"></a>
+  <picture><img src="./assets/github-profile/knowledge-base/badge-python.svg" height="24" alt="Python"></picture>
+  <picture><img src="./assets/github-profile/knowledge-base/badge-sql.svg" height="24" alt="SQL"></picture>
+  <picture><img src="./assets/github-profile/knowledge-base/badge-scikit-learn-r02.svg" height="24" alt="scikit-learn"></picture>
+  <picture><img src="./assets/github-profile/knowledge-base/badge-tensorflow.svg" height="24" alt="TensorFlow"></picture>
+  <picture><img src="./assets/github-profile/knowledge-base/badge-apache-spark.svg" height="24" alt="Apache Spark"></picture>
+  <picture><img src="./assets/github-profile/knowledge-base/badge-git.svg" height="24" alt="Git"></picture>
 </p>
 
 <p align="center">
-  <img src="./assets/github-profile/knowledge-base/overview-kpis.svg"
+  <picture><img src="./assets/github-profile/knowledge-base/overview-kpis.svg"
      width="100%"
-     alt="11 Study Areas · 139 Notebooks · 140 Technical Guides">
+     alt="11 Study Areas · 139 Notebooks · 140 Technical Guides"></picture>
 </p>
 
 <!-- GP09.5 R03 — Study Areas -->
@@ -89,7 +89,7 @@
 <summary><strong>Explore Learning Labs</strong></summary>
 
 <p align="left">
-<img src="./assets/github-profile/navigation/projects-empty-status-en.svg" width="410" alt="No public projects listed yet."><br>
+<picture><img src="./assets/github-profile/navigation/projects-empty-status-en.svg" width="410" alt="No public projects listed yet."></picture><br>
 <a href="https://github.com/eduardojr-pereira/data-science-portfolio/tree/main/learning_labs"><img src="./assets/github-profile/navigation/browse-learning-labs-en.svg" width="410" alt="Browse Learning Labs"></a>
 </p>
 
@@ -99,13 +99,20 @@
 <summary><strong>Explore Independent Experiments</strong></summary>
 
 <p align="left">
-<img src="./assets/github-profile/navigation/projects-empty-status-en.svg" width="410" alt="No public projects listed yet."><br>
+<picture><img src="./assets/github-profile/navigation/projects-empty-status-en.svg" width="410" alt="No public projects listed yet."></picture><br>
 <a href="https://github.com/eduardojr-pereira/data-science-portfolio/tree/main/independent_experiments"><img src="./assets/github-profile/navigation/browse-independent-experiments-en.svg" width="410" alt="Browse Independent Experiments"></a>
 </p>
 
 </details>
 
 <!-- GP09.5 R02 — Portfolio in Numbers -->
+
+<p align="center">
+  <picture>
+    <img src="./assets/github-profile/motion/divider-static.svg"
+     width="50%" alt="">
+  </picture>
+</p>
 
 <h4 align="center">Portfolio in Numbers</h4>
 
@@ -137,9 +144,9 @@
 <h3 align="center">Mindset &amp; Method</h3>
 
 <p align="center">
-  <img src="./assets/github-profile/mindset/badge-analytical-thinking.svg" height="24" alt="Analytical Thinking">
-  <img src="./assets/github-profile/mindset/badge-problem-solving.svg" height="24" alt="Problem Solving">
-  <img src="./assets/github-profile/mindset/badge-communication.svg" height="24" alt="Communication">
+  <picture><img src="./assets/github-profile/mindset/badge-analytical-thinking.svg" height="24" alt="Analytical Thinking"></picture>
+  <picture><img src="./assets/github-profile/mindset/badge-problem-solving.svg" height="24" alt="Problem Solving"></picture>
+  <picture><img src="./assets/github-profile/mindset/badge-communication.svg" height="24" alt="Communication"></picture>
 </p>
 
 <p align="center">

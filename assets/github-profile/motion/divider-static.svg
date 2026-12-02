@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+ width="640" height="24"
+ viewBox="0 0 320 12">
+
+<style>
+.line { stroke:#9D603B; }
+
+@media (prefers-color-scheme: dark) {
+  .line { stroke:#C98D62; }
+}
+</style>
+
+<path d="M0 6H320"
+ class="line"
+ stroke-opacity=".35"
+ stroke-width="1"/>
+
+</svg>
