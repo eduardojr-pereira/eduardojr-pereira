@@ -15,7 +15,11 @@
 <br clear="all">
 
 <p align="center">
-  <img src="./assets/github-profile/motion/divider-en.svg" width="100%" alt="Section divider">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-profile/motion/divider-en-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/github-profile/motion/divider-en-light.svg">
+    <img src="./assets/github-profile/motion/divider-en-light.svg" alt="" width="100%">
+  </picture>
 </p>
 
 <p align="center">
