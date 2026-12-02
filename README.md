@@ -4,7 +4,7 @@
   <img align="right"
    src="./assets/github-profile/hero/orbital-en.svg"
    width="50%" alt="Economics × Data Science — EP">
-  <img src="./assets/github-profile/hero/intro-en.svg"
+  <img src="./assets/github-profile/hero/intro-r04.svg"
    width="45%" alt="Making sense of complexity. Finding meaning in data. Data Analytics · Econometrics · Market Intelligence · Predictive Modeling">
 </p>
 
@@ -23,5 +23,5 @@
 </p>
 
 <p align="center">
-  <img src="./assets/github-profile/education/academic-r03.svg" width="100%" alt="Academic background">
+  <img src="./assets/github-profile/education/academic-r04.svg" width="100%" alt="Economics, Federal University of Viçosa, 2014. Data Science, PUC Minas, 2022.">
 </p>
