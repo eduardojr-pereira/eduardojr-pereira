@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg"
- width="640" height="352" viewBox="0 -26 640 352"
+ width="640" height="368" viewBox="0 -26 640 368"
  role="img" aria-labelledby="title desc" xml:lang="en">
 
 <title id="title">Bike Sharing — Demand &amp; Operational Insights</title>
@@ -11,7 +11,7 @@
   .secondary { fill:#4F4A44; }
   .muted { fill:#5B554E; }
   .accent { fill:#9D603B; }
-  .separator { stroke:#D0D7DE; }
+  .separator { stroke:#D1D9E0; }
   .badge-border { stroke:#898989; stroke-width:.8; }
 
   @media (prefers-color-scheme: dark) {
@@ -20,14 +20,14 @@
     .secondary { fill:#D0CAC2; }
     .muted { fill:#C5BEB5; }
     .accent { fill:#C98D62; }
-    .separator { stroke:#41464D; }
+    .separator { stroke:#3D444D; }
   }
 </style>
 
-<rect x="1" y="1" width="638" height="298"
+<rect x="1" y="1" width="638" height="314"
  rx="6" class="surface" stroke-width="1.4"/>
 
-<g font-family="Manrope,Inter,Arial,sans-serif" transform="translate(0 -42)">
+<g font-family="Manrope,Inter,Arial,sans-serif" transform="translate(0 -26)">
 
   <text x="28" y="82" font-size="38"
     font-weight="600" class="primary">Bike Sharing</text>

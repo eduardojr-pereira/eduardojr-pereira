@@ -3,16 +3,15 @@
  viewBox="0 0 320 12">
 
 <style>
-.line { stroke:#9D603B; }
+.line { stroke:#D1D9E0; }
 
 @media (prefers-color-scheme: dark) {
-  .line { stroke:#C98D62; }
+  .line { stroke:#3D444D; }
 }
 </style>
 
 <path d="M0 6H320"
  class="line"
- stroke-opacity=".35"
  stroke-width="1"/>
 
 </svg>
