@@ -2,37 +2,37 @@
 
 <p align="center">
   <picture>
-    <img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/hero/intro-r04.svg"
+    <img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/hero/intro.svg"
      align="middle" width="380"
      alt="Making sense of complexity. Finding meaning in data. Data Analytics · Econometrics · Market Intelligence · Predictive Modeling">
   </picture>
   <picture>
-    <img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/hero/orbital-en-r02.svg"
+    <img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/hero/orbital_en.svg"
      align="middle" width="420"
      alt="Context &amp; Evidence — EP">
   </picture>
 </p>
 
 <p align="center">
-  <a href="https://eduardojr-pereira.github.io/data-science-portfolio/"><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/hero/website.svg" width="24" alt="Website"></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/eduardo-jr-pereira/"><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/hero/linkedin.svg" width="24" alt="LinkedIn"></a>&nbsp;&nbsp;<a href="mailto:eduardojr.pereira@gmail.com"><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/hero/email.svg" width="24" alt="Email"></a>
+  <a href="https://eduardojr-pereira.github.io/data-science-portfolio/"><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/hero/website.svg" width="24" alt="Website"></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/eduardo-jr-pereira/"><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/hero/linkedin.svg" width="24" alt="LinkedIn"></a>&nbsp;&nbsp;<a href="mailto:eduardojr.pereira@gmail.com"><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/hero/email.svg" width="24" alt="Email"></a>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/motion/divider-en-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/motion/divider-en-light.svg">
-    <img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/motion/divider-en-light.svg" alt="" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/motion/divider_en_dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/motion/divider_en_light.svg">
+    <img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/motion/divider_en_light.svg" alt="" width="100%">
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/education/academic-ufv.svg"
+    <img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/education/academic_ufv.svg"
      width="410" align="middle"
      alt="Bachelor's degree in Economics, Federal University of Viçosa, 2014">
   </picture>
   <picture>
-    <img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/education/academic-puc.svg"
+    <img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/education/academic_puc.svg"
      width="410" align="middle"
      alt="Postgraduate studies in Data Science, PUC Minas, 2022">
   </picture>
@@ -41,25 +41,25 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/motion/divider-en-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/motion/divider-en-light.svg">
-    <img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/motion/divider-en-light.svg" alt="" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/motion/divider_en_dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/motion/divider_en_light.svg">
+    <img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/motion/divider_en_light.svg" alt="" width="100%">
   </picture>
 </p>
 
 <h3 align="center">Data Science Knowledge Base</h3>
 
 <p align="center">
-  <picture><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/knowledge-base/badge-python.svg" height="24" alt="Python"></picture>
-  <picture><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/knowledge-base/badge-sql.svg" height="24" alt="SQL"></picture>
-  <picture><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/knowledge-base/badge-scikit-learn-r02.svg" height="24" alt="scikit-learn"></picture>
-  <picture><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/knowledge-base/badge-tensorflow.svg" height="24" alt="TensorFlow"></picture>
-  <picture><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/knowledge-base/badge-apache-spark.svg" height="24" alt="Apache Spark"></picture>
-  <picture><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/knowledge-base/badge-git.svg" height="24" alt="Git"></picture>
+  <picture><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/knowledge_base/badge_python.svg" height="24" alt="Python"></picture>
+  <picture><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/knowledge_base/badge_sql.svg" height="24" alt="SQL"></picture>
+  <picture><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/knowledge_base/badge_scikit_learn.svg" height="24" alt="scikit-learn"></picture>
+  <picture><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/knowledge_base/badge_tensorflow.svg" height="24" alt="TensorFlow"></picture>
+  <picture><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/knowledge_base/badge_apache_spark.svg" height="24" alt="Apache Spark"></picture>
+  <picture><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/knowledge_base/badge_git.svg" height="24" alt="Git"></picture>
 </p>
 
 <p align="center">
-  <picture><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/knowledge-base/overview-kpis.svg"
+  <picture><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/knowledge_base/overview_kpis.svg"
      width="100%"
      alt="11 Study Areas · 139 Notebooks · 140 Technical Guides"></picture>
 </p>
@@ -67,19 +67,19 @@
 <!-- GP09.6 — Responsive Study Areas -->
 
 <p align="left">
-<a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/00_supplementary_resources"><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/navigation/study-area-00-en.svg" width="410" alt="00 — Supplementary Resources"></a> <a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/01_python_programming"><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/navigation/study-area-01-en.svg" width="410" alt="01 — Python Programming"></a><br>
-<a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/02_data_analysis_visualization"><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/navigation/study-area-02-en.svg" width="410" alt="02 — Data Analysis &amp; Visualization"></a> <a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/03_statistics"><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/navigation/study-area-03-en.svg" width="410" alt="03 — Statistics"></a><br>
-<a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/04_relational_nosql_databases"><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/navigation/study-area-04-en.svg" width="410" alt="04 — Relational &amp; NoSQL Databases"></a> <a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/05_machine_learning"><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/navigation/study-area-05-en.svg" width="410" alt="05 — Machine Learning"></a><br>
-<a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/06_natural_language_processing"><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/navigation/study-area-06-en.svg" width="410" alt="06 — Natural Language Processing"></a> <a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/07_deep_learning"><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/navigation/study-area-07-en.svg" width="410" alt="07 — Deep Learning"></a><br>
-<a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/08_image_analysis_classification"><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/navigation/study-area-08-en.svg" width="410" alt="08 — Image Analysis &amp; Classification"></a> <a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/09_recommender_systems"><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/navigation/study-area-09-en.svg" width="410" alt="09 — Recommender Systems"></a><br>
-<a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/10_big_data_distributed_processing"><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/navigation/study-area-10-en.svg" width="410" alt="10 — Big Data &amp; Distributed Processing"></a>
+<a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/00_supplementary_resources"><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/navigation/study_area_00_en.svg" width="410" alt="00 — Supplementary Resources"></a> <a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/01_python_programming"><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/navigation/study_area_01_en.svg" width="410" alt="01 — Python Programming"></a><br>
+<a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/02_data_analysis_visualization"><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/navigation/study_area_02_en.svg" width="410" alt="02 — Data Analysis &amp; Visualization"></a> <a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/03_statistics"><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/navigation/study_area_03_en.svg" width="410" alt="03 — Statistics"></a><br>
+<a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/04_relational_nosql_databases"><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/navigation/study_area_04_en.svg" width="410" alt="04 — Relational &amp; NoSQL Databases"></a> <a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/05_machine_learning"><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/navigation/study_area_05_en.svg" width="410" alt="05 — Machine Learning"></a><br>
+<a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/06_natural_language_processing"><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/navigation/study_area_06_en.svg" width="410" alt="06 — Natural Language Processing"></a> <a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/07_deep_learning"><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/navigation/study_area_07_en.svg" width="410" alt="07 — Deep Learning"></a><br>
+<a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/08_image_analysis_classification"><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/navigation/study_area_08_en.svg" width="410" alt="08 — Image Analysis &amp; Classification"></a> <a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/09_recommender_systems"><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/navigation/study_area_09_en.svg" width="410" alt="09 — Recommender Systems"></a><br>
+<a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/10_big_data_distributed_processing"><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/navigation/study_area_10_en.svg" width="410" alt="10 — Big Data &amp; Distributed Processing"></a>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/motion/divider-en-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/motion/divider-en-light.svg">
-    <img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/motion/divider-en-light.svg" alt="" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/motion/divider_en_dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/motion/divider_en_light.svg">
+    <img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/motion/divider_en_light.svg" alt="" width="100%">
   </picture>
 </p>
 
@@ -90,7 +90,7 @@
 
 <p align="left">
   <a href="https://eduardojr-pereira.github.io/data-science-portfolio/selected_projects/bike_sharing/reports/index.html"><img
-    src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/selected-projects/bike-sharing-profile-r03.svg"
+    src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/selected_projects/bike_sharing_profile.svg"
     width="390"
     alt="Bike Sharing — Demand and Operational Insights. Data Analytics, Machine Learning, Python, pandas, scikit-learn and Plotly."></a>
 </p>
@@ -101,8 +101,8 @@
 <summary><strong>Explore Learning Labs</strong></summary>
 
 <p align="left">
-<picture><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/navigation/projects-empty-status-en.svg" width="410" alt="No public projects listed yet."></picture><br>
-<a href="https://github.com/eduardojr-pereira/data-science-portfolio/tree/main/learning_labs"><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/navigation/browse-learning-labs-en.svg" width="410" alt="Browse Learning Labs"></a>
+<picture><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/navigation/projects_empty_status_en.svg" width="410" alt="No public projects listed yet."></picture><br>
+<a href="https://github.com/eduardojr-pereira/data-science-portfolio/tree/main/learning_labs"><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/navigation/browse_learning_labs_en.svg" width="410" alt="Browse Learning Labs"></a>
 </p>
 
 </details>
@@ -111,8 +111,8 @@
 <summary><strong>Explore Independent Experiments</strong></summary>
 
 <p align="left">
-<picture><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/navigation/projects-empty-status-en.svg" width="410" alt="No public projects listed yet."></picture><br>
-<a href="https://github.com/eduardojr-pereira/data-science-portfolio/tree/main/independent_experiments"><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/navigation/browse-independent-experiments-en.svg" width="410" alt="Browse Independent Experiments"></a>
+<picture><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/navigation/projects_empty_status_en.svg" width="410" alt="No public projects listed yet."></picture><br>
+<a href="https://github.com/eduardojr-pereira/data-science-portfolio/tree/main/independent_experiments"><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/navigation/browse_independent_experiments_en.svg" width="410" alt="Browse Independent Experiments"></a>
 </p>
 
 </details>
@@ -121,7 +121,7 @@
 
 <p align="center">
   <picture>
-    <img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/motion/divider-static.svg"
+    <img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/motion/divider_static.svg"
      width="50%" alt="">
   </picture>
 </p>
@@ -130,14 +130,14 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/portfolio/language-proficiency-en-dark-r02.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/portfolio/language-proficiency-en-light-r02.svg">
-    <img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/portfolio/language-proficiency-en-light-r02.svg" align="top" width="340" alt="Language proficiency — assessment pending">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/portfolio/language_proficiency_en_dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/portfolio/language_proficiency_en_light.svg">
+    <img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/portfolio/language_proficiency_en_light.svg" align="top" width="340" alt="Language proficiency — assessment pending">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/portfolio/projects-by-domain-en-dark-r02.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/portfolio/projects-by-domain-en-light-r02.svg">
-    <img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/portfolio/projects-by-domain-en-light-r02.svg" align="top" width="378" alt="Projects by domain — distribution pending">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/portfolio/projects_by_domain_en_dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/portfolio/projects_by_domain_en_light.svg">
+    <img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/portfolio/projects_by_domain_en_light.svg" align="top" width="378" alt="Projects by domain — distribution pending">
   </picture>
 </p>
 
@@ -145,32 +145,32 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/motion/divider-en-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/motion/divider-en-light.svg">
-    <img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/motion/divider-en-light.svg" alt="" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/motion/divider_en_dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/motion/divider_en_light.svg">
+    <img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/motion/divider_en_light.svg" alt="" width="100%">
   </picture>
 </p>
 
 <h3 align="center">Mindset &amp; Method</h3>
 
 <p align="center">
-  <picture><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/mindset/badge-analytical-thinking.svg" height="24" alt="Analytical Thinking"></picture>
-  <picture><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/mindset/badge-problem-solving.svg" height="24" alt="Problem Solving"></picture>
-  <picture><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/mindset/badge-communication.svg" height="24" alt="Communication"></picture>
+  <picture><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/mindset/badge_analytical_thinking.svg" height="24" alt="Analytical Thinking"></picture>
+  <picture><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/mindset/badge_problem_solving.svg" height="24" alt="Problem Solving"></picture>
+  <picture><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/mindset/badge_communication.svg" height="24" alt="Communication"></picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/motion/decision-flow-en-dark-r03.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/motion/decision-flow-en-light-r03.svg">
-    <img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/motion/decision-flow-en-light-r03.svg" width="100%" alt="Question · Explore · Understand · Predict · Decide">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/motion/decision_flow_en_dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/motion/decision_flow_en_light.svg">
+    <img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/motion/decision_flow_en_light.svg" width="100%" alt="Question · Explore · Understand · Predict · Decide">
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/mindset/signature-en-dark-r02.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/mindset/signature-en-light-r02.svg">
-    <img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/882df8120eddef0dfef7872759cc93e25cd02ebe/assets/github-profile/mindset/signature-en-light-r02.svg" width="260" alt="From Insight to Impact.">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/mindset/signature_en_dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/mindset/signature_en_light.svg">
+    <img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/mindset/signature_en_light.svg" width="260" alt="From Insight to Impact.">
   </picture>
 </p>
