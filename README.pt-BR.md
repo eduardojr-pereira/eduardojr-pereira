@@ -6,21 +6,19 @@
   <a href="./README.pt-BR.static.md">Versão estática</a>
 </p>
 
-<div>
+<p align="left">
   <img align="right"
    src="./assets/github-profile/hero/orbital-pt-BR.svg"
    width="50%" alt="Economia × Ciência de Dados — EP">
+  <img src="./assets/github-profile/hero/intro-pt-BR.svg"
+   width="45%" alt="Compreender a complexidade. Encontrar significado nos dados. Análise de Dados · Econometria · Inteligência de Mercado · Modelagem Preditiva">
+</p>
 
-  <h3>Compreender a complexidade.</h3>
-  <p><strong>Encontrar significado nos dados.</strong></p>
-  <p><a href="https://eduardojr-pereira.github.io/data-science-portfolio/"><img src="./assets/github-profile/hero/website.svg" width="24" alt="Site"></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/eduardo-jr-pereira/"><img src="./assets/github-profile/hero/linkedin.svg" width="24" alt="LinkedIn"></a>&nbsp;&nbsp;<a href="mailto:eduardojr.pereira@gmail.com"><img src="./assets/github-profile/hero/email.svg" width="24" alt="E-mail"></a></p>
-</div>
+<p align="left">
+  <a href="https://eduardojr-pereira.github.io/data-science-portfolio/"><img src="./assets/github-profile/hero/website.svg" width="24" alt="Site"></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/eduardo-jr-pereira/"><img src="./assets/github-profile/hero/linkedin.svg" width="24" alt="LinkedIn"></a>&nbsp;&nbsp;<a href="mailto:eduardojr.pereira@gmail.com"><img src="./assets/github-profile/hero/email.svg" width="24" alt="E-mail"></a>
+</p>
 
 <br clear="all">
-
-<p align="center">
-  <img src="./assets/github-profile/hero/specialties-pt-BR.svg" height="20" alt="Análise de Dados · Econometria · Inteligência de Mercado · Modelagem Preditiva">
-</p>
 
 ### Projetos selecionados
 
