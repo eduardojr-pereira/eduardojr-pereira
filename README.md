@@ -149,11 +149,3 @@
     <img src="./assets/github-profile/mindset/signature-en-light.svg" width="260" alt="From Insight to Impact.">
   </picture>
 </p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-profile/motion/divider-en-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/github-profile/motion/divider-en-light.svg">
-    <img src="./assets/github-profile/motion/divider-en-light.svg" alt="" width="100%">
-  </picture>
-</p>
