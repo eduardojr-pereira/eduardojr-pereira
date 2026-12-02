@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+ width="378" height="300"
+ viewBox="0 0 378 300"
+ role="img" xml:lang="en">
+
+<title>Projects by domain — distribution pending</title>
+
+<text x="215" y="22" font-family="Manrope,Inter,Arial,sans-serif" font-size="14" font-weight="500" fill="#C5BEB5" text-anchor="middle">Projects by Domain</text>
+<circle cx="215" cy="137" r="94" fill="none" stroke="#414347" stroke-width="26"/>
+<text x="215" y="135" font-family="Manrope,Inter,Arial,sans-serif" font-size="16" font-weight="500" fill="#C98D62" text-anchor="middle">Coming soon</text>
+<text x="215" y="154" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="400" fill="#C5BEB5" text-anchor="middle">Portfolio overview</text>
+<circle cx="75" cy="259" r="4" fill="#C98D62"/>
+<text x="87" y="263" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="400" fill="#C5BEB5" text-anchor="start">Data Analytics</text>
+<circle cx="231" cy="259" r="4" fill="#A69C8F"/>
+<text x="243" y="263" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="400" fill="#C5BEB5" text-anchor="start">Econometrics</text>
+<circle cx="75" cy="283" r="4" fill="#767B80"/>
+<text x="87" y="287" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="400" fill="#C5BEB5" text-anchor="start">Market Intelligence</text>
+<circle cx="231" cy="283" r="4" fill="#545454"/>
+<text x="243" y="287" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="400" fill="#C5BEB5" text-anchor="start">Predictive Modeling</text>
+
+</svg>

@@ -2,8 +2,8 @@
 
 <p align="left">
   <img align="right"
-   src="./assets/github-profile/hero/orbital-en.svg"
-   width="50%" alt="Economics × Data Science — EP">
+   src="./assets/github-profile/hero/orbital-en-r02.svg"
+   width="50%" alt="Context &amp; Evidence — EP">
   <img src="./assets/github-profile/hero/intro-r04.svg"
    width="45%" alt="Making sense of complexity. Finding meaning in data. Data Analytics · Econometrics · Market Intelligence · Predictive Modeling">
 </p>
@@ -23,7 +23,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/github-profile/education/academic-r04.svg" width="100%" alt="Economics, Federal University of Viçosa, 2014. Data Science, PUC Minas, 2022.">
+  <img src="./assets/github-profile/education/academic-r05.svg" width="100%" alt="Economics, Federal University of Viçosa, 2014. Data Science, PUC Minas, 2022.">
 </p>
 
 
@@ -115,22 +115,24 @@
 
 </details>
 
-<!-- GP09.5 R01 — Portfolio in Numbers -->
+<!-- GP09.5 R02 — Portfolio in Numbers -->
 
 <h4 align="center">Portfolio in Numbers</h4>
 
-<p align="center">
+<p align="left">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-profile/portfolio/language-proficiency-en-dark-r01.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/github-profile/portfolio/language-proficiency-en-light-r01.svg">
-    <img src="./assets/github-profile/portfolio/language-proficiency-en-light-r01.svg" width="340" alt="Language proficiency — assessment pending">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-profile/portfolio/language-proficiency-en-dark-r02.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/github-profile/portfolio/language-proficiency-en-light-r02.svg">
+    <img src="./assets/github-profile/portfolio/language-proficiency-en-light-r02.svg" align="left" width="340" alt="Language proficiency — assessment pending">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-profile/portfolio/projects-by-domain-en-dark-r01.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/github-profile/portfolio/projects-by-domain-en-light-r01.svg">
-    <img src="./assets/github-profile/portfolio/projects-by-domain-en-light-r01.svg" width="378" alt="Projects by domain — distribution pending">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-profile/portfolio/projects-by-domain-en-dark-r02.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/github-profile/portfolio/projects-by-domain-en-light-r02.svg">
+    <img src="./assets/github-profile/portfolio/projects-by-domain-en-light-r02.svg" align="right" width="378" alt="Projects by domain — distribution pending">
   </picture>
 </p>
+
+<br clear="all">
 
 <!-- GP09.4 R03 — Mindset & Method -->
 
@@ -146,7 +148,6 @@
 
 <p align="center">
   <img src="./assets/github-profile/mindset/badge-analytical-thinking.svg" height="24" alt="Analytical Thinking">
-  <img src="./assets/github-profile/mindset/badge-critical-thinking.svg" height="24" alt="Critical Thinking">
   <img src="./assets/github-profile/mindset/badge-problem-solving.svg" height="24" alt="Problem Solving">
   <img src="./assets/github-profile/mindset/badge-communication.svg" height="24" alt="Communication">
 </p>
