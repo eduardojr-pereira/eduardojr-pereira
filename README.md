@@ -1,18 +1,21 @@
 <!-- EP GitHub Profile — GP09 Hero -->
 
-<p align="left">
-  <picture><img align="right"
-   src="./assets/github-profile/hero/orbital-en-r02.svg"
-   width="50%" alt="Context &amp; Evidence — EP"></picture>
-  <picture><img src="./assets/github-profile/hero/intro-r04.svg"
-   width="45%" alt="Making sense of complexity. Finding meaning in data. Data Analytics · Econometrics · Market Intelligence · Predictive Modeling"></picture>
+<p align="center">
+  <picture>
+    <img src="./assets/github-profile/hero/intro-r04.svg"
+     align="middle" width="380"
+     alt="Making sense of complexity. Finding meaning in data. Data Analytics · Econometrics · Market Intelligence · Predictive Modeling">
+  </picture>
+  <picture>
+    <img src="./assets/github-profile/hero/orbital-en-r02.svg"
+     align="middle" width="420"
+     alt="Context &amp; Evidence — EP">
+  </picture>
 </p>
 
-<p align="left">
+<p align="center">
   <a href="https://eduardojr-pereira.github.io/data-science-portfolio/"><img src="./assets/github-profile/hero/website.svg" width="24" alt="Website"></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/eduardo-jr-pereira/"><img src="./assets/github-profile/hero/linkedin.svg" width="24" alt="LinkedIn"></a>&nbsp;&nbsp;<a href="mailto:eduardojr.pereira@gmail.com"><img src="./assets/github-profile/hero/email.svg" width="24" alt="Email"></a>
 </p>
-
-<br clear="all">
 
 <p align="center">
   <picture>
@@ -23,7 +26,16 @@
 </p>
 
 <p align="center">
-  <picture><img src="./assets/github-profile/education/academic-r06.svg" width="100%" alt="Economics, Federal University of Viçosa, 2014. Data Science, PUC Minas, 2022."></picture>
+  <picture>
+    <img src="./assets/github-profile/education/academic-ufv.svg"
+     width="410" align="middle"
+     alt="Bachelor's degree in Economics, Federal University of Viçosa, 2014">
+  </picture>
+  <picture>
+    <img src="./assets/github-profile/education/academic-puc.svg"
+     width="410" align="middle"
+     alt="Postgraduate studies in Data Science, PUC Minas, 2022">
+  </picture>
 </p>
 
 
@@ -52,15 +64,15 @@
      alt="11 Study Areas · 139 Notebooks · 140 Technical Guides"></picture>
 </p>
 
-<!-- GP09.5 R03 — Study Areas -->
+<!-- GP09.6 — Responsive Study Areas -->
 
 <p align="left">
-<a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/00_supplementary_resources"><img src="./assets/github-profile/navigation/study-area-00-en.svg" width="410" alt="00 — Supplementary Resources"></a> <a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/06_natural_language_processing"><img src="./assets/github-profile/navigation/study-area-06-en.svg" width="410" alt="06 — Natural Language Processing"></a><br>
-<a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/01_python_programming"><img src="./assets/github-profile/navigation/study-area-01-en.svg" width="410" alt="01 — Python Programming"></a> <a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/07_deep_learning"><img src="./assets/github-profile/navigation/study-area-07-en.svg" width="410" alt="07 — Deep Learning"></a><br>
-<a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/02_data_analysis_visualization"><img src="./assets/github-profile/navigation/study-area-02-en.svg" width="410" alt="02 — Data Analysis &amp; Visualization"></a> <a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/08_image_analysis_classification"><img src="./assets/github-profile/navigation/study-area-08-en.svg" width="410" alt="08 — Image Analysis &amp; Classification"></a><br>
-<a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/03_statistics"><img src="./assets/github-profile/navigation/study-area-03-en.svg" width="410" alt="03 — Statistics"></a> <a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/09_recommender_systems"><img src="./assets/github-profile/navigation/study-area-09-en.svg" width="410" alt="09 — Recommender Systems"></a><br>
-<a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/04_relational_nosql_databases"><img src="./assets/github-profile/navigation/study-area-04-en.svg" width="410" alt="04 — Relational &amp; NoSQL Databases"></a> <a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/10_big_data_distributed_processing"><img src="./assets/github-profile/navigation/study-area-10-en.svg" width="410" alt="10 — Big Data &amp; Distributed Processing"></a><br>
-<a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/05_machine_learning"><img src="./assets/github-profile/navigation/study-area-05-en.svg" width="410" alt="05 — Machine Learning"></a>
+<a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/00_supplementary_resources"><img src="./assets/github-profile/navigation/study-area-00-en.svg" width="410" alt="00 — Supplementary Resources"></a> <a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/01_python_programming"><img src="./assets/github-profile/navigation/study-area-01-en.svg" width="410" alt="01 — Python Programming"></a><br>
+<a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/02_data_analysis_visualization"><img src="./assets/github-profile/navigation/study-area-02-en.svg" width="410" alt="02 — Data Analysis &amp; Visualization"></a> <a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/03_statistics"><img src="./assets/github-profile/navigation/study-area-03-en.svg" width="410" alt="03 — Statistics"></a><br>
+<a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/04_relational_nosql_databases"><img src="./assets/github-profile/navigation/study-area-04-en.svg" width="410" alt="04 — Relational &amp; NoSQL Databases"></a> <a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/05_machine_learning"><img src="./assets/github-profile/navigation/study-area-05-en.svg" width="410" alt="05 — Machine Learning"></a><br>
+<a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/06_natural_language_processing"><img src="./assets/github-profile/navigation/study-area-06-en.svg" width="410" alt="06 — Natural Language Processing"></a> <a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/07_deep_learning"><img src="./assets/github-profile/navigation/study-area-07-en.svg" width="410" alt="07 — Deep Learning"></a><br>
+<a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/08_image_analysis_classification"><img src="./assets/github-profile/navigation/study-area-08-en.svg" width="410" alt="08 — Image Analysis &amp; Classification"></a> <a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/09_recommender_systems"><img src="./assets/github-profile/navigation/study-area-09-en.svg" width="410" alt="09 — Recommender Systems"></a><br>
+<a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/10_big_data_distributed_processing"><img src="./assets/github-profile/navigation/study-area-10-en.svg" width="410" alt="10 — Big Data &amp; Distributed Processing"></a>
 </p>
 
 <p align="center">
@@ -116,20 +128,18 @@
 
 <h4 align="center">Portfolio in Numbers</h4>
 
-<p align="left">
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/github-profile/portfolio/language-proficiency-en-dark-r02.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/github-profile/portfolio/language-proficiency-en-light-r02.svg">
-    <img src="./assets/github-profile/portfolio/language-proficiency-en-light-r02.svg" align="left" width="340" alt="Language proficiency — assessment pending">
+    <img src="./assets/github-profile/portfolio/language-proficiency-en-light-r02.svg" align="top" width="340" alt="Language proficiency — assessment pending">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/github-profile/portfolio/projects-by-domain-en-dark-r02.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/github-profile/portfolio/projects-by-domain-en-light-r02.svg">
-    <img src="./assets/github-profile/portfolio/projects-by-domain-en-light-r02.svg" align="right" width="378" alt="Projects by domain — distribution pending">
+    <img src="./assets/github-profile/portfolio/projects-by-domain-en-light-r02.svg" align="top" width="378" alt="Projects by domain — distribution pending">
   </picture>
 </p>
-
-<br clear="all">
 
 <!-- GP09.4 R03 — Mindset & Method -->
 

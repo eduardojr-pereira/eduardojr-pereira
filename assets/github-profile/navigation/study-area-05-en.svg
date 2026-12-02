@@ -17,9 +17,21 @@
   .accent { fill: #C98D62; }
   .stripe { fill: #202329; }
 }
+
+.stripe {
+  opacity: 1;
+}
+
+@media (max-width: 409px) {
+  .stripe {
+    opacity: 0;
+  }
+}
 </style>
 
 
+
+<rect width="410" height="34" class="stripe"/>
 
 <text x="12" y="22"
  font-family="Inter,Arial,sans-serif"
