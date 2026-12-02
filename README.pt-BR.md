@@ -30,15 +30,15 @@ Análise de dados · Econometria · Inteligência de mercado · Modelagem predit
 
 </div>
 
+### Sobre mim
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/github-profile/motion/divider-pt-BR-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/github-profile/motion/divider-pt-BR-light.svg">
-    <img src="./assets/github-profile/motion/divider-pt-BR-light.svg" alt="" width="640">
+    <img src="./assets/github-profile/motion/divider-pt-BR-light.svg" alt="" width="100%">
   </picture>
 </p>
-
-## Sobre mim
 
 **Onde a curiosidade encontra o método.**
 
@@ -48,9 +48,15 @@ Com experiências em diferentes setores, abordo os dados com curiosidade, rigor 
 
 *Menos suposições. Mais compreensão.*
 
----
+### Projetos selecionados
 
-## Projetos selecionados
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-profile/motion/divider-pt-BR-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/github-profile/motion/divider-pt-BR-light.svg">
+    <img src="./assets/github-profile/motion/divider-pt-BR-light.svg" alt="" width="100%">
+  </picture>
+</p>
 
 <!-- SELECTED_PROJECTS_START: Portfolio featured order -->
 <p align="center">
@@ -70,9 +76,15 @@ Análise de mais de 3,29 milhões de aluguéis do Capital Bikeshare em 2011–20
 
 [Explorar o Portfolio](https://eduardojr-pereira.github.io/data-science-portfolio/)
 
----
+### Data Science Knowledge Base
 
-## Data Science Knowledge Base
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-profile/motion/divider-pt-BR-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/github-profile/motion/divider-pt-BR-light.svg">
+    <img src="./assets/github-profile/motion/divider-pt-BR-light.svg" alt="" width="100%">
+  </picture>
+</p>
 
 Estudo estruturado, dos fundamentos às aplicações especializadas.
 
@@ -90,9 +102,15 @@ As conexões são simbólicas, não representam pré-requisitos. Os guias integr
 
 [Explorar a Knowledge Base](https://github.com/eduardojr-pereira/data-science-knowledge-base)
 
----
+### Competências técnicas
 
-## Competências técnicas
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-profile/motion/divider-pt-BR-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/github-profile/motion/divider-pt-BR-light.svg">
+    <img src="./assets/github-profile/motion/divider-pt-BR-light.svg" alt="" width="100%">
+  </picture>
+</p>
 
 | Domínio | Métodos e ferramentas |
 | --- | --- |
@@ -153,17 +171,29 @@ Demonstrações conceituais e dados sintéticos; não são resultados de projeto
 
 </details>
 
----
+### Formação acadêmica
 
-## Formação acadêmica
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-profile/motion/divider-pt-BR-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/github-profile/motion/divider-pt-BR-light.svg">
+    <img src="./assets/github-profile/motion/divider-pt-BR-light.svg" alt="" width="100%">
+  </picture>
+</p>
 
 | Instituição | Formação | Ano |
 | --- | --- | ---: |
 | Universidade Federal de Viçosa (UFV) | Bacharelado em Ciências Econômicas | 2014 |
 | PUC Minas | Pós-graduação em Ciência de Dados | 2022 |
 
----
+### Entre em contato
 
-## Entre em contato
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-profile/motion/divider-pt-BR-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/github-profile/motion/divider-pt-BR-light.svg">
+    <img src="./assets/github-profile/motion/divider-pt-BR-light.svg" alt="" width="100%">
+  </picture>
+</p>
 
 [Website](https://eduardojr-pereira.github.io/data-science-portfolio/) · [LinkedIn](https://www.linkedin.com/in/eduardo-jr-pereira/) · [E-mail](mailto:eduardojr.pereira@gmail.com)

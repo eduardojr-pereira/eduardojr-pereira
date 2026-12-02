@@ -30,15 +30,15 @@ Data Analytics · Econometrics · Market Intelligence · Predictive Modeling
 
 </div>
 
+### About me
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/github-profile/motion/divider-en-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/github-profile/motion/divider-en-light.svg">
-    <img src="./assets/github-profile/motion/divider-en-light.svg" alt="" width="640">
+    <img src="./assets/github-profile/motion/divider-en-light.svg" alt="" width="100%">
   </picture>
 </p>
-
-## About me
 
 **Where curiosity meets method.**
 
@@ -48,9 +48,15 @@ Drawing on experience across different industries, I approach data with curiosit
 
 *Less assumption. More understanding.*
 
----
+### Selected Projects
 
-## Selected Projects
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-profile/motion/divider-en-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/github-profile/motion/divider-en-light.svg">
+    <img src="./assets/github-profile/motion/divider-en-light.svg" alt="" width="100%">
+  </picture>
+</p>
 
 <!-- SELECTED_PROJECTS_START: Portfolio featured order -->
 <p align="center">
@@ -70,9 +76,15 @@ An analysis of more than 3.29 million Capital Bikeshare rentals in 2011–2012, 
 
 [Explore the Portfolio](https://eduardojr-pereira.github.io/data-science-portfolio/)
 
----
+### Data Science Knowledge Base
 
-## Data Science Knowledge Base
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-profile/motion/divider-en-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/github-profile/motion/divider-en-light.svg">
+    <img src="./assets/github-profile/motion/divider-en-light.svg" alt="" width="100%">
+  </picture>
+</p>
 
 Structured learning, from foundational methods to specialized applications.
 
@@ -90,9 +102,15 @@ Connections are symbolic, not prerequisites. The guides are part of the document
 
 [Explore the Knowledge Base](https://github.com/eduardojr-pereira/data-science-knowledge-base)
 
----
+### Technical skills
 
-## Technical skills
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-profile/motion/divider-en-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/github-profile/motion/divider-en-light.svg">
+    <img src="./assets/github-profile/motion/divider-en-light.svg" alt="" width="100%">
+  </picture>
+</p>
 
 | Domain | Methods and tools |
 | --- | --- |
@@ -153,17 +171,29 @@ Conceptual demonstrations and synthetic data; these are not project results.
 
 </details>
 
----
+### Education
 
-## Education
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-profile/motion/divider-en-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/github-profile/motion/divider-en-light.svg">
+    <img src="./assets/github-profile/motion/divider-en-light.svg" alt="" width="100%">
+  </picture>
+</p>
 
 | Institution | Qualification | Year |
 | --- | --- | ---: |
 | Federal University of Viçosa (UFV) | Bachelor's degree in Economics | 2014 |
 | PUC Minas | Postgraduate studies in Data Science | 2022 |
 
----
+### Let's get in touch
 
-## Let's get in touch
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-profile/motion/divider-en-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/github-profile/motion/divider-en-light.svg">
+    <img src="./assets/github-profile/motion/divider-en-light.svg" alt="" width="100%">
+  </picture>
+</p>
 
 [Website](https://eduardojr-pereira.github.io/data-science-portfolio/) · [LinkedIn](https://www.linkedin.com/in/eduardo-jr-pereira/) · [Email](mailto:eduardojr.pereira@gmail.com)
