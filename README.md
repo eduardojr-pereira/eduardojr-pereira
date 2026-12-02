@@ -6,25 +6,20 @@
   <a href="./README.static.md">Static version</a>
 </p>
 
-<table width="100%">
-<tr>
-<td width="54%" valign="middle" align="left">
-  <h1>Eduardo Pereira</h1>
+<div>
+  <img align="right"
+   src="./assets/github-profile/hero/orbital-en.svg"
+   width="50%" alt="Economics × Data Science — EP">
+
   <h3>Making sense of complexity.</h3>
   <p><strong>Finding meaning in data.</strong></p>
-  <p>My background in Economics and Data Science connects economic reasoning, statistical methods and computational tools to the investigation of real-world problems.</p>
   <p><a href="https://eduardojr-pereira.github.io/data-science-portfolio/"><img src="./assets/github-profile/hero/website.svg" width="24" alt="Website"></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/eduardo-jr-pereira/"><img src="./assets/github-profile/hero/linkedin.svg" width="24" alt="LinkedIn"></a>&nbsp;&nbsp;<a href="mailto:eduardojr.pereira@gmail.com"><img src="./assets/github-profile/hero/email.svg" width="24" alt="Email"></a></p>
-</td>
-<td width="46%" valign="middle" align="center">
-  <img src="./assets/github-profile/hero/orbital-en.svg"
-   width="100%" alt="Economics × Data Science — EP">
-</td>
-</tr>
-</table>
+</div>
+
+<br clear="all">
 
 <p align="center">
-  <img src="./assets/github-profile/hero/specialties-en.svg"
-   width="100%" alt="Data Analytics · Econometrics · Market Intelligence · Predictive Modeling">
+  <img src="./assets/github-profile/hero/specialties-en.svg" height="20" alt="Data Analytics · Econometrics · Market Intelligence · Predictive Modeling">
 </p>
 
 ### Selected Projects

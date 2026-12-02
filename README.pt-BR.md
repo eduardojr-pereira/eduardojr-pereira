@@ -6,25 +6,20 @@
   <a href="./README.pt-BR.static.md">Versão estática</a>
 </p>
 
-<table width="100%">
-<tr>
-<td width="54%" valign="middle" align="left">
-  <h1>Eduardo Pereira</h1>
+<div>
+  <img align="right"
+   src="./assets/github-profile/hero/orbital-pt-BR.svg"
+   width="50%" alt="Economia × Ciência de Dados — EP">
+
   <h3>Compreender a complexidade.</h3>
   <p><strong>Encontrar significado nos dados.</strong></p>
-  <p>Minha formação em Economia e Ciência de Dados conecta o raciocínio econômico, os métodos estatísticos e as ferramentas computacionais à investigação de problemas reais.</p>
   <p><a href="https://eduardojr-pereira.github.io/data-science-portfolio/"><img src="./assets/github-profile/hero/website.svg" width="24" alt="Site"></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/eduardo-jr-pereira/"><img src="./assets/github-profile/hero/linkedin.svg" width="24" alt="LinkedIn"></a>&nbsp;&nbsp;<a href="mailto:eduardojr.pereira@gmail.com"><img src="./assets/github-profile/hero/email.svg" width="24" alt="E-mail"></a></p>
-</td>
-<td width="46%" valign="middle" align="center">
-  <img src="./assets/github-profile/hero/orbital-pt-BR.svg"
-   width="100%" alt="Economia × Ciência de Dados — EP">
-</td>
-</tr>
-</table>
+</div>
+
+<br clear="all">
 
 <p align="center">
-  <img src="./assets/github-profile/hero/specialties-pt-BR.svg"
-   width="100%" alt="Análise de Dados · Econometria · Inteligência de Mercado · Modelagem Preditiva">
+  <img src="./assets/github-profile/hero/specialties-pt-BR.svg" height="20" alt="Análise de Dados · Econometria · Inteligência de Mercado · Modelagem Preditiva">
 </p>
 
 ### Projetos selecionados
