@@ -40,7 +40,7 @@
 <p align="center">
   <a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/01_python_programming"><img src="./assets/github-profile/knowledge-base/badge-python.svg" height="24" alt="Python"></a>
   <a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/04_relational_nosql_databases"><img src="./assets/github-profile/knowledge-base/badge-sql.svg" height="24" alt="SQL"></a>
-  <a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/05_machine_learning"><img src="./assets/github-profile/knowledge-base/badge-scikit-learn.svg" height="24" alt="scikit-learn"></a>
+  <a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/05_machine_learning"><img src="./assets/github-profile/knowledge-base/badge-scikit-learn-r02.svg" height="24" alt="scikit-learn"></a>
   <a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/07_deep_learning"><img src="./assets/github-profile/knowledge-base/badge-tensorflow.svg" height="24" alt="TensorFlow"></a>
   <a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/10_big_data_distributed_processing"><img src="./assets/github-profile/knowledge-base/badge-apache-spark.svg" height="24" alt="Apache Spark"></a>
   <a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/commits/main/"><img src="./assets/github-profile/knowledge-base/badge-git.svg" height="24" alt="Git"></a>
@@ -88,15 +88,12 @@
 <details>
 <summary><strong>Explore Selected Projects</strong></summary>
 
-<p align="center">
-  <a href="https://eduardojr-pereira.github.io/data-science-portfolio/selected_projects/bike_sharing/reports/index.html">
-    <img src="./assets/github-profile/selected-projects/bike-sharing-profile.svg"
-     width="100%"
-     alt="Bike Sharing — Demand and Operational Insights. 3.29 million rentals, 731 daily records and 17,379 hourly records.">
-  </a>
+<p align="left">
+  <a href="https://eduardojr-pereira.github.io/data-science-portfolio/selected_projects/bike_sharing/reports/index.html"><img
+    src="./assets/github-profile/selected-projects/bike-sharing-profile-r02.svg"
+    width="390"
+    alt="Bike Sharing — Demand and Operational Insights. Data Analytics, Machine Learning, Python, pandas, scikit-learn and Plotly."></a>
 </p>
-
-<p><a href="https://github.com/eduardojr-pereira/data-science-portfolio/tree/main/selected_projects/bike_sharing">Source code ↗</a></p>
 
 </details>
 
@@ -117,11 +114,3 @@
 <p><a href="https://github.com/eduardojr-pereira/data-science-portfolio/tree/main/independent_experiments">Browse Independent Experiments ↗</a></p>
 
 </details>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-profile/motion/divider-en-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/github-profile/motion/divider-en-light.svg">
-    <img src="./assets/github-profile/motion/divider-en-light.svg" alt="" width="100%">
-  </picture>
-</p>
