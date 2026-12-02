@@ -114,3 +114,13 @@
 <p><a href="https://github.com/eduardojr-pereira/data-science-portfolio/tree/main/independent_experiments">Browse Independent Experiments ↗</a></p>
 
 </details>
+
+<!-- GP09.4 — From Question to Decision -->
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-profile/motion/decision-flow-en-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/github-profile/motion/decision-flow-en-light.svg">
+    <img src="./assets/github-profile/motion/decision-flow-en-light.svg" width="100%" alt="Question · Explore · Understand · Predict · Decide">
+  </picture>
+</p>
