@@ -23,5 +23,5 @@
 </p>
 
 <p align="center">
-  <img src="./assets/github-profile/education/academic-en.svg" width="100%" alt="Academic background">
+  <img src="./assets/github-profile/education/academic-r03.svg" width="100%" alt="Academic background">
 </p>
