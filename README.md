@@ -1,11 +1,5 @@
 <!-- EP GitHub Profile — GP09 Hero -->
 
-<p align="right">
-  <a href="./README.md">English</a> ·
-  <a href="./README.pt-BR.md">Português</a> ·
-  <a href="./README.static.md">Static version</a>
-</p>
-
 <p align="left">
   <img align="right"
    src="./assets/github-profile/hero/orbital-en.svg"

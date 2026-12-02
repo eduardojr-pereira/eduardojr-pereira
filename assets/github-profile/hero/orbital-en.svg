@@ -37,12 +37,6 @@
 }
 </style>
 
-<!-- Neutral intersection -->
-<path d="M170 33.54
- A100 100 0 0 1 170 196.46
- A100 100 0 0 1 170 33.54Z"
- fill="#D9D9D9"/>
-
 <!-- Fixed circles -->
 <g class="accent" fill="none" stroke-width=".8">
   <circle cx="112" cy="115" r="100"/>
