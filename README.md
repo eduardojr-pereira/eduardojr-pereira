@@ -115,12 +115,45 @@
 
 </details>
 
-<!-- GP09.4 — From Question to Decision -->
+<!-- GP09.4 R03 — Mindset & Method -->
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-profile/motion/decision-flow-en-dark-r02.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/github-profile/motion/decision-flow-en-light-r02.svg">
-    <img src="./assets/github-profile/motion/decision-flow-en-light-r02.svg" width="100%" alt="Question · Explore · Understand · Predict · Decide">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-profile/motion/divider-en-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/github-profile/motion/divider-en-light.svg">
+    <img src="./assets/github-profile/motion/divider-en-light.svg" alt="" width="100%">
+  </picture>
+</p>
+
+<h3 align="center">Mindset &amp; Method</h3>
+
+<p align="center">
+  <img src="./assets/github-profile/mindset/badge-analytical-thinking.svg" height="24" alt="Analytical Thinking">
+  <img src="./assets/github-profile/mindset/badge-critical-thinking.svg" height="24" alt="Critical Thinking">
+  <img src="./assets/github-profile/mindset/badge-problem-solving.svg" height="24" alt="Problem Solving">
+  <img src="./assets/github-profile/mindset/badge-communication.svg" height="24" alt="Communication">
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-profile/motion/decision-flow-en-dark-r03.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/github-profile/motion/decision-flow-en-light-r03.svg">
+    <img src="./assets/github-profile/motion/decision-flow-en-light-r03.svg" width="100%" alt="Question · Explore · Understand · Predict · Decide">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-profile/mindset/signature-en-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/github-profile/mindset/signature-en-light.svg">
+    <img src="./assets/github-profile/mindset/signature-en-light.svg" width="260" alt="From Insight to Impact.">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-profile/motion/divider-en-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/github-profile/motion/divider-en-light.svg">
+    <img src="./assets/github-profile/motion/divider-en-light.svg" alt="" width="100%">
   </picture>
 </p>
