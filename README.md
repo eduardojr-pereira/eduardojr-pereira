@@ -3,7 +3,7 @@
 <p align="center">
   <picture>
     <img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/hero/intro.svg"
-     align="middle" width="380"
+     align="middle" width="400"
      alt="Making sense of complexity. Finding meaning in data. Data Analytics · Econometrics · Market Intelligence · Predictive Modeling">
   </picture>
   <picture>
@@ -66,13 +66,13 @@
 
 <!-- GP09.6 — Responsive Study Areas -->
 
-<p align="left">
-<a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/00_supplementary_resources"><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/navigation/study_area_00_en.svg" width="410" alt="00 — Supplementary Resources"></a> <a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/01_python_programming"><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/navigation/study_area_01_en.svg" width="410" alt="01 — Python Programming"></a><br>
-<a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/02_data_analysis_visualization"><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/navigation/study_area_02_en.svg" width="410" alt="02 — Data Analysis &amp; Visualization"></a> <a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/03_statistics"><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/navigation/study_area_03_en.svg" width="410" alt="03 — Statistics"></a><br>
-<a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/04_relational_nosql_databases"><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/navigation/study_area_04_en.svg" width="410" alt="04 — Relational &amp; NoSQL Databases"></a> <a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/05_machine_learning"><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/navigation/study_area_05_en.svg" width="410" alt="05 — Machine Learning"></a><br>
-<a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/06_natural_language_processing"><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/navigation/study_area_06_en.svg" width="410" alt="06 — Natural Language Processing"></a> <a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/07_deep_learning"><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/navigation/study_area_07_en.svg" width="410" alt="07 — Deep Learning"></a><br>
-<a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/08_image_analysis_classification"><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/navigation/study_area_08_en.svg" width="410" alt="08 — Image Analysis &amp; Classification"></a> <a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/09_recommender_systems"><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/navigation/study_area_09_en.svg" width="410" alt="09 — Recommender Systems"></a><br>
-<a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/10_big_data_distributed_processing"><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/navigation/study_area_10_en.svg" width="410" alt="10 — Big Data &amp; Distributed Processing"></a>
+<p align="center">
+<a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/00_supplementary_resources"><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/6e980a0e98ef41d1189de22cb85f52ad2ac0dab1/assets/github_profile/navigation/study_area_00_en.svg" width="410" alt="00 — Supplementary Resources"></a> <a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/01_python_programming"><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/6e980a0e98ef41d1189de22cb85f52ad2ac0dab1/assets/github_profile/navigation/study_area_01_en.svg" width="410" alt="01 — Python Programming"></a><br>
+<a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/02_data_analysis_visualization"><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/6e980a0e98ef41d1189de22cb85f52ad2ac0dab1/assets/github_profile/navigation/study_area_02_en.svg" width="410" alt="02 — Data Analysis &amp; Visualization"></a> <a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/03_statistics"><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/6e980a0e98ef41d1189de22cb85f52ad2ac0dab1/assets/github_profile/navigation/study_area_03_en.svg" width="410" alt="03 — Statistics"></a><br>
+<a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/04_relational_nosql_databases"><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/6e980a0e98ef41d1189de22cb85f52ad2ac0dab1/assets/github_profile/navigation/study_area_04_en.svg" width="410" alt="04 — Relational &amp; NoSQL Databases"></a> <a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/05_machine_learning"><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/6e980a0e98ef41d1189de22cb85f52ad2ac0dab1/assets/github_profile/navigation/study_area_05_en.svg" width="410" alt="05 — Machine Learning"></a><br>
+<a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/06_natural_language_processing"><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/6e980a0e98ef41d1189de22cb85f52ad2ac0dab1/assets/github_profile/navigation/study_area_06_en.svg" width="410" alt="06 — Natural Language Processing"></a> <a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/07_deep_learning"><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/6e980a0e98ef41d1189de22cb85f52ad2ac0dab1/assets/github_profile/navigation/study_area_07_en.svg" width="410" alt="07 — Deep Learning"></a><br>
+<a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/08_image_analysis_classification"><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/6e980a0e98ef41d1189de22cb85f52ad2ac0dab1/assets/github_profile/navigation/study_area_08_en.svg" width="410" alt="08 — Image Analysis &amp; Classification"></a> <a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/09_recommender_systems"><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/6e980a0e98ef41d1189de22cb85f52ad2ac0dab1/assets/github_profile/navigation/study_area_09_en.svg" width="410" alt="09 — Recommender Systems"></a><br>
+<a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/tree/main/10_big_data_distributed_processing"><img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/6e980a0e98ef41d1189de22cb85f52ad2ac0dab1/assets/github_profile/navigation/study_area_10_en.svg" width="410" alt="10 — Big Data &amp; Distributed Processing"></a>
 </p>
 
 <p align="center">
@@ -130,14 +130,14 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/portfolio/language_proficiency_en_dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/portfolio/language_proficiency_en_light.svg">
-    <img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/portfolio/language_proficiency_en_light.svg" align="top" width="340" alt="Language proficiency — assessment pending">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/6e980a0e98ef41d1189de22cb85f52ad2ac0dab1/assets/github_profile/portfolio/language_proficiency_en_dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/6e980a0e98ef41d1189de22cb85f52ad2ac0dab1/assets/github_profile/portfolio/language_proficiency_en_light.svg">
+    <img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/6e980a0e98ef41d1189de22cb85f52ad2ac0dab1/assets/github_profile/portfolio/language_proficiency_en_light.svg" align="top" width="410" alt="Programming &amp; Web — Python 4/5, R 3/5, SQL 3/5, JavaScript 3/5, HTML/CSS 4/5">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/portfolio/projects_by_domain_en_dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/portfolio/projects_by_domain_en_light.svg">
-    <img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/portfolio/projects_by_domain_en_light.svg" align="top" width="378" alt="Projects by domain — distribution pending">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/6e980a0e98ef41d1189de22cb85f52ad2ac0dab1/assets/github_profile/portfolio/projects_by_domain_en_dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/6e980a0e98ef41d1189de22cb85f52ad2ac0dab1/assets/github_profile/portfolio/projects_by_domain_en_light.svg">
+    <img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/6e980a0e98ef41d1189de22cb85f52ad2ac0dab1/assets/github_profile/portfolio/projects_by_domain_en_light.svg" align="top" width="410" alt="Projects by domain — distribution pending">
   </picture>
 </p>
 
@@ -161,9 +161,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/motion/decision_flow_en_dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/motion/decision_flow_en_light.svg">
-    <img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/7223210dbf5698f35430fa0f9ed6ff92c34dd26c/assets/github_profile/motion/decision_flow_en_light.svg" width="100%" alt="Question · Explore · Understand · Predict · Decide">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/6e980a0e98ef41d1189de22cb85f52ad2ac0dab1/assets/github_profile/motion/decision_flow_en_dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/6e980a0e98ef41d1189de22cb85f52ad2ac0dab1/assets/github_profile/motion/decision_flow_en_light.svg">
+    <img src="https://raw.githubusercontent.com/eduardojr-pereira/ep-brand-assets/6e980a0e98ef41d1189de22cb85f52ad2ac0dab1/assets/github_profile/motion/decision_flow_en_light.svg" width="100%" alt="Question · Explore · Understand · Predict · Decide">
   </picture>
 </p>
 
