@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="35"
+     viewBox="0 0 1200 35"
+     preserveAspectRatio="none">
+  <style>
+    .static { display: none; }
+    @media (prefers-reduced-motion: reduce) {
+      path { display: none; }
+      path.static { display: inline; }
+    }
+  </style>
+  <g transform="translate(0 35) scale(1 -1)">
+    <path fill="#829EBA" d="M0 0H1200V23 Q900 35 600 23 T0 23Z"><animate attributeName="d" dur="16s" values="M0 0H1200V23 Q900 35 600 23 T0 23Z;M0 0H1200V23 Q900 11 600 23 T0 23Z;M0 0H1200V23 Q900 35 600 23 T0 23Z" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1" repeatCount="indefinite"/></path><path class="static" fill="#829EBA" d="M0 0H1200V23 Q900 35 600 23 T0 23Z"/><path fill="#648BA8" d="M0 0H1200V16 Q900 28 600 16 T0 16Z"><animate attributeName="d" dur="14s" values="M0 0H1200V16 Q900 28 600 16 T0 16Z;M0 0H1200V16 Q900 4 600 16 T0 16Z;M0 0H1200V16 Q900 28 600 16 T0 16Z" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1" repeatCount="indefinite"/></path><path class="static" fill="#648BA8" d="M0 0H1200V16 Q900 28 600 16 T0 16Z"/><path fill="#416B8C" d="M0 0H1200V9 Q900 21 600 9 T0 9Z"><animate attributeName="d" dur="12s" values="M0 0H1200V9 Q900 21 600 9 T0 9Z;M0 0H1200V9 Q900 -3 600 9 T0 9Z;M0 0H1200V9 Q900 21 600 9 T0 9Z" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1" repeatCount="indefinite"/></path><path class="static" fill="#416B8C" d="M0 0H1200V9 Q900 21 600 9 T0 9Z"/>
+  </g>
+</svg>
