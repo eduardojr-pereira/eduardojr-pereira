@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/waves/header.svg" width="100%" alt="" />
+  <img src="assets/waves/header.svg?v=7e7bfe8" width="100%" alt="" />
 </p>
 
 <p align="center">
@@ -18,5 +18,5 @@
 </p>
 
 <p align="center">
-  <img src="assets/waves/footer.svg" width="100%" alt="" />
+  <img src="assets/waves/footer.svg?v=7e7bfe8" width="100%" alt="" />
 </p>
